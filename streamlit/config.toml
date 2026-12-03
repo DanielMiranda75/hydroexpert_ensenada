@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#0284C7"          # Azul agua brillante para botones y acentos
+backgroundColor = "#F8FAFC"       # Fondo gris-azulado muy suave (descansa la vista)
+secondaryBackgroundColor = "#FFFFFF" # Tarjetas y barra lateral en blanco puro
+textColor = "#0F172A"             # Texto oscuro de alto contraste
+font = "sans serif"
